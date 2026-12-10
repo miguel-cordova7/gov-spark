@@ -1,0 +1,116 @@
+{
+  "format": "layers-model",
+  "generatedBy": "keras v2.21.0",
+  "convertedBy": "TensorFlow.js Native Exporter",
+  "modelTopology": {
+    "keras_version": "2.15.0",
+    "backend": "tensorflow",
+    "model_config": {
+      "class_name": "Sequential",
+      "config": {
+        "name": "sequential",
+        "layers": [
+          {
+            "class_name": "InputLayer",
+            "config": {
+              "batch_input_shape": [
+                null,
+                4
+              ],
+              "dtype": "float32",
+              "sparse": false,
+              "name": "input_layer"
+            }
+          },
+          {
+            "class_name": "Dense",
+            "config": {
+              "name": "tram_oculta_1",
+              "trainable": true,
+              "dtype": "float32",
+              "units": 32,
+              "activation": "relu",
+              "use_bias": true
+            }
+          },
+          {
+            "class_name": "Dense",
+            "config": {
+              "name": "tram_oculta_2",
+              "trainable": true,
+              "dtype": "float32",
+              "units": 16,
+              "activation": "relu",
+              "use_bias": true
+            }
+          },
+          {
+            "class_name": "Dense",
+            "config": {
+              "name": "tram_salida_softmax",
+              "trainable": true,
+              "dtype": "float32",
+              "units": 3,
+              "activation": "softmax",
+              "use_bias": true
+            }
+          }
+        ]
+      }
+    }
+  },
+  "weightsManifest": [
+    {
+      "paths": [
+        "group1-shard1of1.bin"
+      ],
+      "weights": [
+        {
+          "name": "tram_oculta_1/kernel",
+          "shape": [
+            4,
+            32
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "tram_oculta_1/bias",
+          "shape": [
+            32
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "tram_oculta_2/kernel",
+          "shape": [
+            32,
+            16
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "tram_oculta_2/bias",
+          "shape": [
+            16
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "tram_salida_softmax/kernel",
+          "shape": [
+            16,
+            3
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "tram_salida_softmax/bias",
+          "shape": [
+            3
+          ],
+          "dtype": "float32"
+        }
+      ]
+    }
+  ]
+}
