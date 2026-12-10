@@ -29,9 +29,10 @@ Plataforma web de gestión municipal, enfocada en la priorización de trámites 
 ---
 ## Desarrollado por
 
-| Miguel Córdova |
-| :---: |
-| <picture><img src="https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/eliot.gif?raw=true" width="250" alt="James"></picture>|
+<div align="center">
+  <h3>Miguel Córdova</h3>
+  <picture><img src="https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/eliot.gif?raw=true" width="250" alt="James"></picture>
+</div>
 
 <br>
 
